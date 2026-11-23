@@ -21,5 +21,5 @@ def type():
         if x in pokemon["type"]:
             print(pokemon["name"][language])
         else:
-            print("There wasn't this type: ")
+            print("There wasn't this type")
 type()
