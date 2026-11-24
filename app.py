@@ -12,7 +12,7 @@ data = json.load(pokedex)
 language = input("What language would you like: ")
 def find_pokemon():
     for pokemon in data:
-        print (pokemon["name"][language])
+        print(pokemon["name"][language])
 find_pokemon()
 
 x = input("What type of pokemon would you like: ").capitalize()
@@ -20,6 +20,19 @@ def type():
     for pokemon in data:
         if x in pokemon["type"]:
             print(pokemon["name"][language])
-        else:
-            print("There wasn't this type")
+    else:
+        print("There wasn't this type")
 type()
+
+y = input("What pokemon would you like: ").capitalize()
+def specific_pokemon():
+    for pokemon in data:
+        if y in pokemon["name"][language]:
+            print(pokemon["name"][language])
+    else:
+        print("This pokemon doesn't exist")
+specific_pokemon()
+
+import json
+pokedex = open("./moves.json", encoding="utf8")
+mata = json.load(moves)
