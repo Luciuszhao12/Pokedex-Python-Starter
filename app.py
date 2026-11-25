@@ -34,5 +34,14 @@ def specific_pokemon():
 specific_pokemon()
 
 import json
-pokedex = open("./moves.json", encoding="utf8")
+moves = open("./moves.json", encoding="utf8")
 mata = json.load(moves)
+
+z = input("What pokemon's moves do you want: ").capitalize()
+def move():
+    for pokemon in mata:
+        if z in pokemon["name"][language]:
+            print(pokemon["ename"][language])
+    else:
+        print("This pokemon doesn't exist")
+move()
