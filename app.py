@@ -37,10 +37,10 @@ import json
 moves = open("./moves.json", encoding="utf8")
 mata = json.load(moves)
 
-z = input("What pokemon's moves do you want: ").capitalize()
+z = input("What pokemon's type's moves: ").capitalize()
 def move():
     for pokemon in mata:
-        if z in pokemon["name"][language]:
+        if z in pokemon["type"][language]:
             print(pokemon["ename"][language])
     else:
         print("This pokemon doesn't exist")
