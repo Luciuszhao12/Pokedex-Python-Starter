@@ -11,30 +11,34 @@ pokedex = open("./pokedex.json", encoding="utf8")
 data = json.load(pokedex)
 
 
-def find_pokemon():
-    language = input("What language would you like, English, French, Chinese or Japanese: ").capitalize()
+language = input("What language would you like, English, French, Chinese or Japanese: ").lower()
+def find_pokemon():  
     for pokemon in data:
         print(pokemon["name"][language])
 find_pokemon()
 
 
+
 def type():
-   type == True
-   x = input("What type of pokemon would you like: ").capitalize() 
-   for pokemon in data:
-        if x in pokemon["type"]:
-            print(pokemon["name"][language])
-        if type == False:
+        x = input("What type of pokemon would you like: ").title()
+        found = False
+        for pokemon in data:
+            if x in pokemon["type"]:
+                print(pokemon["name"][language])
+                found = True
+        if found == False:
             print("this type doesn't exist")
 type()
 
-y = input("What pokemon would you like: ").capitalize()
 def specific_pokemon():
-    for pokemon in data:
-        if y in pokemon["name"][language]:
-            print(pokemon["name"][language])
-    else:
-        print("This pokemon doesn't exist")
+        y = input("What pokemon would you like: ").capitalize()
+        specific = False
+        for pokemon in data:
+            if y in pokemon["name"][language]:
+                print(pokemon["name"][language])
+                specific == True
+        if specific == False:
+            print("This pokemon doesn't exist")
 specific_pokemon()
 
 import json
