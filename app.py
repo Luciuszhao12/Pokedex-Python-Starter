@@ -9,19 +9,23 @@
 import json
 pokedex = open("./pokedex.json", encoding="utf8")
 data = json.load(pokedex)
-language = input("What language would you like: ")
+
+
 def find_pokemon():
+    language = input("What language would you like, English, French, Chinese or Japanese: ").capitalize()
     for pokemon in data:
         print(pokemon["name"][language])
 find_pokemon()
 
-x = input("What type of pokemon would you like: ").capitalize()
+
 def type():
-    for pokemon in data:
+   type == True
+   x = input("What type of pokemon would you like: ").capitalize() 
+   for pokemon in data:
         if x in pokemon["type"]:
             print(pokemon["name"][language])
-    else:
-        print("There wasn't this type")
+        if type == False:
+            print("this type doesn't exist")
 type()
 
 y = input("What pokemon would you like: ").capitalize()
@@ -40,8 +44,8 @@ mata = json.load(moves)
 z = input("What pokemon's type's moves: ").capitalize()
 def move():
     for pokemon in mata:
-        if z in pokemon["type"][language]:
-            print(pokemon["ename"][language])
+        if z in pokemon["type"]:
+            print(pokemon["ename"])
     else:
-        print("This pokemon doesn't exist")
+        print("This type doesn't exist")
 move()
