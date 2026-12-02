@@ -36,9 +36,9 @@ def specific_pokemon():
         for pokemon in data:
             if y in pokemon["name"][language]:
                 print(pokemon["name"][language])
-                specific == True
+                specific = True
         if specific == False:
-            print("This pokemon doesn't exist")
+            print("this pokemon doesn't exist")
 specific_pokemon()
 
 import json
@@ -47,9 +47,11 @@ mata = json.load(moves)
 
 z = input("What pokemon's type's moves: ").capitalize()
 def move():
+    ability = False
     for pokemon in mata:
         if z in pokemon["type"]:
             print(pokemon["ename"])
-    else:
+            ability = True
+    if ability == False:
         print("This type doesn't exist")
 move()
