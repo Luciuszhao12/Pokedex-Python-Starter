@@ -15,7 +15,7 @@ language = input("What language would you like, English, French, Chinese or Japa
 def find_pokemon():  
     for pokemon in data:
         print(pokemon["name"][language])
-find_pokemon()
+#find_pokemon()
 
 
 
@@ -28,7 +28,7 @@ def type():
                 found = True
         if found == False:
             print("this type doesn't exist")
-type()
+#type()
 
 def specific_pokemon():
         y = input("What pokemon would you like: ").capitalize()
@@ -39,7 +39,7 @@ def specific_pokemon():
                 specific = True
         if specific == False:
             print("this pokemon doesn't exist")
-specific_pokemon()
+#specific_pokemon()
 
 import json
 moves = open("./moves.json", encoding="utf8")
