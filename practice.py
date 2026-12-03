@@ -54,16 +54,13 @@ data = [
 # price greater than 50. Then print how many items there were.
 # ------------------------------------------------------------
 
-number_item = 0
-def find_item():
-    for order in data:
-        for item in order["items"]:
-            if item["price"] > 50:
-                number_item += 1
-                print(order["name"],item["sku"],item["price"])
-                print(number_item)
-find_item()
-
+total_item = 0 
+for order in data:
+    for item in order["items"]:
+        if item["price"] > 50:
+            total_item += 1
+            print(order["name"],item["sku"],item["price"])      
+print(total_item)
 # ------------------------------------------------------------
 # Q2. Accumulator
 # Calculate and print the average "weight" of all the items.
